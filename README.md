@@ -8,9 +8,9 @@ A comparative deep learning benchmark evaluating lightweight (**MobileNetV2**) a
 
 | File | Description |
 | :--- | :--- |
-| `01_MobileNetV2_Training.ipynb` | Data pipeline, two-stage transfer learning, and evaluation for MobileNetV2. |
-| `02_ResNet50_Training.ipynb` | Data pipeline, two-stage transfer learning, and evaluation for ResNet50. |
-| `03_PostHoc_Benchmark_Verification.ipynb` | Unified evaluation of saved model checkpoints, per-class metrics, and McNemar's statistical significance test. |
+| `P2_MobileNetV2_FinalVersion.ipynb` | Data pipeline, two-stage transfer learning, and evaluation for MobileNetV2. |
+| `P2_ResNet50_Benchmark_FinalVersion.ipynb` | Data pipeline, two-stage transfer learning, and evaluation for ResNet50. |
+| `P2_Model_Comparison_and_Verification.ipynb` | Unified evaluation of saved model checkpoints, per-class metrics, and McNemar's statistical significance test. |
 
 ---
 
