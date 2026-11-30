@@ -116,16 +116,3 @@ Large dataset archives (`.zip`) and trained model weights (`.keras`) are exclude
 4. Run `03_PostHoc_Benchmark_Verification.ipynb` pointing to the saved checkpoints to reproduce the classification report, Paired McNemar's test, and GPU latency/VRAM profiling.
 
 ---
-
-## Citation
-
-If you reference this code or benchmark in academic work, please cite:
-
-```bibtex
-@mastersthesis{lee2026butterfly,
-  author  = {Lee, Re Xuan},
-  title   = {Automated Butterfly and Moth Classification Using Deep Learning: A Comparative Benchmark Analysis},
-  school  = {Faculty of Computer Science \& Information Technology, Universiti Malaya},
-  year    = {2026},
-  address = {Kuala Lumpur, Malaysia}
-}
